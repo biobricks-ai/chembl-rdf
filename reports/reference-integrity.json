@@ -1,0 +1,1 @@
+{"status":"insufficient-evidence","profile":"reference-rdf-import","tabular_conversion_coverage":"not-applicable","available_evidence":[],"missing":["materialized source artifact","source checksum","complete or bounded RDF parse","statement cardinality","complete-subject ontology sample"]}
