@@ -1,1 +1,1 @@
-{"status":"profiled-legacy-import","reason":"Reference/import repository uses integrity profile; full artifact validation awaits local DVC materialization","profile":"reference-rdf-import"}
+{"status":"blocked-source-not-materialized","reason":"The current upstream release and every compressed source object are inventoried and reachable, but no complete local or DVC artifact exists and no RDF statements have been parsed.","profile":"reference-rdf-import","upstream_inventory":"validated","graph_artifact":"absent"}

@@ -14,7 +14,8 @@ The download includes all ChEMBL RDF Turtle files:
 - Drug mechanisms and clinical phase data
 - Document and reference information
 
-Total compressed size: ~15 GB
+The exact compressed size is release-dependent. Run
+`python stages/00_inventory.py` for a bounded inventory before downloading.
 
 ## SPARQL Endpoint
 
@@ -25,6 +26,9 @@ Official: https://www.ebi.ac.uk/rdf/services/sparql
 ```bash
 # Download full release
 uv run python stages/01_download.py
+
+# Inventory the current release without downloading RDF content
+uv run python stages/00_inventory.py
 
 # Via DVC
 dvc repro

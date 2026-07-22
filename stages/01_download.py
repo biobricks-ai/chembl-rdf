@@ -27,7 +27,11 @@ def get_latest_version():
     print("Finding latest ChEMBL RDF release...")
     r = requests.get(BASE_URL + "/", timeout=30)
     r.raise_for_status()
-    versions = sorted(set(re.findall(r'([\d.]+)/', r.text)), reverse=True)
+    versions = sorted(
+        set(re.findall(r'([\d.]+)/', r.text)),
+        key=lambda value: tuple(map(int, value.split("."))),
+        reverse=True,
+    )
     for v in versions:
         if re.match(r'^\d+\.\d+$', v):
             print(f"Latest version: {v}")

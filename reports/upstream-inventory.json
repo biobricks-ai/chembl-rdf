@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-07-22T16:40:30.200252+00:00",
+  "release": "37.0",
+  "release_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBL-RDF/37.0/",
+  "files": [
+    {
+      "name": "chembl_37.0_activity.ttl.gz",
+      "bytes": 965496003
+    },
+    {
+      "name": "chembl_37.0_assay.ttl.gz",
+      "bytes": 316610509
+    },
+    {
+      "name": "chembl_37.0_bindingsite.ttl.gz",
+      "bytes": 161621
+    },
+    {
+      "name": "chembl_37.0_biocmpt.ttl.gz",
+      "bytes": 313213
+    },
+    {
+      "name": "chembl_37.0_cellline.ttl.gz",
+      "bytes": 59899
+    },
+    {
+      "name": "chembl_37.0_complextarget_targetcmpt_ls.ttl.gz",
+      "bytes": 22871
+    },
+    {
+      "name": "chembl_37.0_document.ttl.gz",
+      "bytes": 8866610
+    },
+    {
+      "name": "chembl_37.0_grouptarget_targetcmpt_ls.ttl.gz",
+      "bytes": 13485
+    },
+    {
+      "name": "chembl_37.0_indication.ttl.gz",
+      "bytes": 2657817
+    },
+    {
+      "name": "chembl_37.0_journal.ttl.gz",
+      "bytes": 9824
+    },
+    {
+      "name": "chembl_37.0_moa.ttl.gz",
+      "bytes": 354852
+    },
+    {
+      "name": "chembl_37.0_molecule.ttl.gz",
+      "bytes": 1356969752
+    },
+    {
+      "name": "chembl_37.0_molhierarchy.ttl.gz",
+      "bytes": 1668677
+    },
+    {
+      "name": "chembl_37.0_protclass.ttl.gz",
+      "bytes": 723120
+    },
+    {
+      "name": "chembl_37.0_singletarget_targetcmpt_ls.ttl.gz",
+      "bytes": 73590
+    },
+    {
+      "name": "chembl_37.0_source.ttl.gz",
+      "bytes": 2960
+    },
+    {
+      "name": "chembl_37.0_target.ttl.gz",
+      "bytes": 800926
+    },
+    {
+      "name": "chembl_37.0_targetcmpt.ttl.gz",
+      "bytes": 15036266
+    },
+    {
+      "name": "chembl_37.0_targetcmpt_uniprot_ls.ttl.gz",
+      "bytes": 94749
+    },
+    {
+      "name": "chembl_37.0_targetrel.ttl.gz",
+      "bytes": 498584
+    },
+    {
+      "name": "chembl_37.0_unichem.ttl.gz",
+      "bytes": 192780043
+    }
+  ],
+  "file_count": 21,
+  "compressed_bytes": 2863215371,
+  "scope": "upstream inventory only; no RDF content was downloaded or parsed"
+}
